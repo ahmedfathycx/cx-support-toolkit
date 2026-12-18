@@ -6,9 +6,11 @@
 
 Created by **Ahmed Fathy** · Version 1.0.0
 
+**Free to download, install and use** for personal and professional customer support work. Your ChatGPT or Codex plan and workspace permissions still apply.
+
 [Get the ChatGPT plugin](downloads/CX-Support-Toolkit-ChatGPT.zip) · [Get the Codex skills](downloads/CX-Support-Toolkit-Codex.zip) · [Explore ten examples](EXAMPLES.md#try-the-workflows)
 
-## Try it in a minute
+## Try it without installing
 
 Open [Support Analytics](skills/cs-analytics/SKILL.md), copy the instructions below the heading into a chat, then paste this fictional example.
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Support Integration Design"
+  short_description: "Design scoped tools for support data"
+  default_prompt: "Help me draft a read-only case lookup contract and a mock test plan."

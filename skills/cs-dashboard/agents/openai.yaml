@@ -1,0 +1,4 @@
+interface:
+  display_name: "Support Dashboard"
+  short_description: "Build an interactive view of service metrics"
+  default_prompt: "Help me build a filterable dashboard from these weekly support counts."

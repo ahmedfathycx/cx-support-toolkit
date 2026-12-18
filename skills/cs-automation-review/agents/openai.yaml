@@ -1,0 +1,4 @@
+interface:
+  display_name: "Automation Review"
+  short_description: "Find missed alerts and duplicate actions"
+  default_prompt: "Help me check this routing rule for gaps, duplicate events and retries."

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cx-support-toolkit-cs",
+  "version": "1.0.0",
+  "description": "Ten reusable skills for customer support managers across industries, from ticket triage to service quality and automation.",
+  "author": {
+    "name": "Ahmed Fathy"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CX Support Toolkit",
+        "shortDescription": "Ten customer support skills",
+        "developerName": "Ahmed Fathy",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "longDescription": "Review support queues, measure customer satisfaction and identify recurring problems. Draft replies, escalations and help articles. Build dashboards, test chatbots, review automation rules and design read-only integrations. Start with pasted examples or a redacted export from your own system.",
+        "defaultPrompt": [
+          "Group these support cases by reason and flag which ones need a manager.",
+          "Compare these two weeks of support data and show the numbers behind each rate.",
+          "Turn this verified solution into a help article and a short customer reply."
+        ]
+      }
+    }
+  }
+}

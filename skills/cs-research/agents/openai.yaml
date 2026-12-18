@@ -1,0 +1,4 @@
+interface:
+  display_name: "Case Research"
+  short_description: "Resolve conflicting evidence and policies"
+  default_prompt: "Help me compare these policy excerpts and identify the applicable rule."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customer Journey QA"
+  short_description: "Test self-service flows and chatbot handoffs"
+  default_prompt: "Help me test the password reset journey using these anonymized transcripts."

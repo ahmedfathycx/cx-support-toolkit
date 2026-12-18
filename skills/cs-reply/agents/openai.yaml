@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customer Reply Writer"
+  short_description: "Draft customer replies and reusable macros"
+  default_prompt: "Help me draft a warm customer reply based only on these facts."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Escalation Brief"
+  short_description: "Prepare an actionable handoff for another team"
+  default_prompt: "Help me group these reports into a concise escalation with one clear request."

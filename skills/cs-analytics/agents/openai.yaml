@@ -1,0 +1,4 @@
+interface:
+  display_name: "Support Analytics"
+  short_description: "Explain service trends with reproducible metrics"
+  default_prompt: "Help me compare the two periods and calculate satisfaction and survey coverage."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ticket Triage"
+  short_description: "Sort cases by reason, urgency and impact"
+  default_prompt: "Help me triage these requests and explain which ones need a human decision."

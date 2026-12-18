@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="400" viewBox="0 0 1560 400" role="img" aria-labelledby="title">
+<title id="title">CX Support Toolkit</title>
+<g transform="translate(22 62) scale(.36)">
+<path d="M569 151L992 614M569 614L992 151" stroke="#00B8A6" stroke-width="152" stroke-linecap="round" fill="none"/>
+<path d="M780.5 270L883.5 382.5L780.5 495L677.5 382.5Z" fill="#083579"/>
+<path d="M569 151A287 287 0 1 0 569 614" fill="none" stroke="#2352DE" stroke-width="152" stroke-linecap="round"/>
+<path d="M108 551L54 729Q48 751 70 743L279 657Z" fill="#2352DE"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="465" y="244" fill="#102743" font-weight="700" font-size="143" letter-spacing="-6">Support Toolkit</text>
+</g>
+</svg>

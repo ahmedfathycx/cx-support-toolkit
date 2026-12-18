@@ -1,0 +1,4 @@
+interface:
+  display_name: "Help Article Writer"
+  short_description: "Turn verified solutions into support articles"
+  default_prompt: "Help me turn this verified solution into a help article, a bot answer and three test questions."

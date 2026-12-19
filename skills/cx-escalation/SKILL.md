@@ -1,5 +1,5 @@
 ---
-name: cs-escalation
+name: cx-escalation
 description: "Prepare a technical or operational escalation for support, product or engineering from customer reports and incident evidence."
 ---
 # Escalation Brief

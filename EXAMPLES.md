@@ -10,7 +10,7 @@ Choose the package for your app. You only need one copy of each skill in a given
 
 **ChatGPT** — On the web, open Plugins and select Add ZIP file if your account supports it. Choose CX-Support-Toolkit-ChatGPT.zip without extracting that inner file. Open the imported plugin and connect it if prompted. If upload is unavailable, your plan or workspace may restrict imports. You can still paste a sample request into a chat to explore the workflow.
 
-**Codex** — Extract CX-Support-Toolkit-Codex.zip. Copy the ten cs- folders inside skills to ~/.agents/skills for personal use or .agents/skills in a project for project use. Create the folder if needed. Keep each SKILL.md inside its own folder. Do not overwrite existing folders. Start a new chat and type $cs- to find the skills. To remove them, move only the folders you added out of the skills directory.
+**Codex** — Extract CX-Support-Toolkit-Codex.zip. Copy the ten cx- folders inside skills to ~/.agents/skills for personal use or .agents/skills in a project for project use. Create the folder if needed. Keep each SKILL.md inside its own folder. Do not overwrite existing folders. Start a new chat and type $cx- to find the skills. To remove them, move only the folders you added out of the skills directory.
 
 **Without installation** — Open one of the SKILL.md files in the Codex package, copy the instructions below its heading into a chat and add the sample request. This works for text tasks. Features such as file creation or browser execution still require compatible tools.
 
@@ -36,43 +36,43 @@ For sensitive or regulated cases, use approved systems and keep eligibility, med
 
 Each example is fictional. In ChatGPT select the toolkit and paste the example. In Codex begin with the corresponding command.
 
-### Ticket Triage · `$cs-triage`
+### Ticket Triage · `$cx-triage`
 
 A customer reports two charges for one order. Another asks where to find an invoice. Which needs a person to investigate, and why?
 
-### Support Analytics · `$cs-analytics`
+### Support Analytics · `$cx-analytics`
 
 Last week 18 of 20 respondents were satisfied out of 100 surveyed. This week 32 of 40 were satisfied out of 100 surveyed. Compare satisfaction and response rates.
 
-### Customer Journey QA · `$cs-browser-qa`
+### Customer Journey QA · `$cx-browser-qa`
 
 Our rule allows one handoff per conversation. The first agent request opened case A. A second request opened case B. Score this transcript and propose a regression test.
 
-### Help Article Writer · `$cs-kb-article`
+### Help Article Writer · `$cx-kb-article`
 
 Verified process for paid accounts only. Open Billing, select Invoices, choose a month and select Download PDF. Draft the article and explain how the bot should handle a free account.
 
-### Support Integration Design · `$cs-mcp-builder`
+### Support Integration Design · `$cx-mcp-builder`
 
 Our service desk needs a read-only case lookup by reference. Expose status and last update only. Include a sample result and a test for a user from another organization.
 
-### Case Research · `$cs-research`
+### Case Research · `$cx-research`
 
 The current returns policy allows 30 days. A discussion proposes 14 days next quarter. A customer purchased 20 days ago. What does the evidence support today?
 
-### Escalation Brief · `$cs-escalation`
+### Escalation Brief · `$cx-escalation`
 
 Three customers report that checkout stalls after payment. Only one has a confirmed receipt. Draft a handoff without assuming three completed payments.
 
-### Support Dashboard · `$cs-dashboard`
+### Support Dashboard · `$cx-dashboard`
 
 Week 1 had 20 chats and 4 handoffs, plus 80 emails and 8 handoffs. Week 2 had 40 chats and 8 handoffs, plus 60 emails and 6 handoffs. Build a dashboard by week and channel.
 
-### Automation Review · `$cs-automation-review`
+### Automation Review · `$cx-automation-review`
 
 Coverage is 09:00 inclusive to 17:00 exclusive in local time. New cases outside coverage should trigger one alert. Test both boundaries, a retry and a reopened case.
 
-### Customer Reply Writer · `$cs-reply`
+### Customer Reply Writer · `$cx-reply`
 
 The carrier recorded a delay. No new delivery date is confirmed. The customer already supplied the order reference. Write a short reply without promising a date.
 

@@ -1,5 +1,5 @@
 ---
-name: cs-kb-article
+name: cx-kb-article
 description: "Draft Help Center articles and chatbot-ready FAQs from verified solutions or reconcile conflicting support content."
 ---
 # Help Article Writer

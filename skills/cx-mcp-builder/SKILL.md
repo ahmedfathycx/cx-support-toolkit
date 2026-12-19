@@ -1,5 +1,5 @@
 ---
-name: cs-mcp-builder
+name: cx-mcp-builder
 description: "Design or implement a support MCP server or tool contract for help desks, chat platforms or customer databases. Use for bridge development and integration testing."
 ---
 # Support Integration Design

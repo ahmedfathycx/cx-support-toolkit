@@ -1,5 +1,5 @@
 ---
-name: cs-analytics
+name: cx-analytics
 description: "Analyze help desk and chatbot exports, ticket trends, CSAT, handoffs and automation outcomes. Use for metric investigation and recurring CX reports."
 ---
 # Support Analytics

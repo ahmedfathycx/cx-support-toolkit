@@ -1,5 +1,5 @@
 ---
-name: cs-reply
+name: cx-reply
 description: "Draft customer-facing email, chat replies or support macros using verified case facts, channel and policy."
 ---
 # Customer Reply Writer

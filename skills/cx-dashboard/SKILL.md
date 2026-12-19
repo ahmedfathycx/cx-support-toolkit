@@ -1,5 +1,5 @@
 ---
-name: cs-dashboard
+name: cx-dashboard
 description: "Create an interactive HTML dashboard for support trends, bot QA, customer friction or automation outcomes from supplied data."
 ---
 # Support Dashboard

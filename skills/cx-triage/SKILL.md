@@ -1,5 +1,5 @@
 ---
-name: cs-triage
+name: cx-triage
 description: "Classify support tickets by contact reason, impact, urgency and likely queue. Use for backlog reviews and routing recommendations."
 ---
 # Ticket Triage

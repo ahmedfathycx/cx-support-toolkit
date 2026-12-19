@@ -1,5 +1,5 @@
 ---
-name: cs-automation-review
+name: cx-automation-review
 description: "Plan, debug and test support automations, including schedules, routing, notification triggers and integration retries."
 ---
 # Automation Review

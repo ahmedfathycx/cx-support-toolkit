@@ -1,5 +1,5 @@
 ---
-name: cs-browser-qa
+name: cx-browser-qa
 description: "Plan or run authorized browser checks of customer flows, Help Center links and bot dialogs using available browser tools or Playwright."
 ---
 # Customer Journey QA

@@ -1,5 +1,5 @@
 ---
-name: cs-research
+name: cx-research
 description: "Investigate a customer issue across support records, policy documents, release notes and team discussions before drafting a reply."
 ---
 # Case Research

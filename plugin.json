@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cx-support-toolkit-cs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ten reusable skills for customer support managers across industries, from ticket triage to service quality and automation.",
   "author": {
     "name": "Ahmed Fathy"

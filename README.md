@@ -12,7 +12,7 @@ Created by **Ahmed Fathy** · Version 1.0.0
 
 ## Try it without installing
 
-Open [Support Analytics](skills/cs-analytics/SKILL.md), copy the instructions below the heading into a chat, then paste this fictional example.
+Open [Support Analytics](skills/cx-analytics/SKILL.md), copy the instructions below the heading into a chat, then paste this fictional example.
 
 > Last week 18 of 20 respondents were satisfied out of 100 surveyed. This week 32 of 40 were satisfied out of 100 surveyed. Compare satisfaction and response rates. What should I investigate before drawing conclusions?
 
@@ -33,8 +33,10 @@ If the import option is unavailable, use the copy-and-paste method above. Worksp
 ### Codex
 
 1. Extract the Codex ZIP. Open its `skills` folder.
-2. Copy the desired `cs-` folders into `~/.agents/skills` for personal use or `.agents/skills` inside one project. Create the destination if needed. Keep each folder intact and check before replacing an existing skill.
-3. Start a new chat and type `$cs-` to find your skills. To uninstall, move only the folders you added out of that directory.
+2. Copy the desired `cx-` folders into `~/.agents/skills` for personal use or `.agents/skills` inside one project. Create the destination if needed. Keep each folder intact and check before replacing an existing skill.
+3. Start a new chat and type `$cx-` to find your skills. To uninstall, move only the folders you added out of that directory.
+
+Already using the public toolkit? Upload the new ChatGPT ZIP to update it. In Codex, update any saved prompts to use the new `$cx-` names and move the old `cs-` folders from this toolkit out of your skills directory. Check for existing `cx-` folders before copying.
 
 ## Adapt it to your industry
 
@@ -58,16 +60,16 @@ For sensitive or regulated cases, use approved systems and keep eligibility, med
 
 | When you need to… | Open the skill |
 |---|---|
-| Separate urgent cases from recurring issues | [Ticket Triage](skills/cs-triage/SKILL.md) |
-| Explain a change in satisfaction or handoffs | [Support Analytics](skills/cs-analytics/SKILL.md) |
-| Find bot regressions and duplicate escalations | [Customer Journey QA](skills/cs-browser-qa/SKILL.md) |
-| Turn a verified fix into self-service guidance | [Help Article Writer](skills/cs-kb-article/SKILL.md) |
-| Design a read-only help desk integration | [Support Integration Design](skills/cs-mcp-builder/SKILL.md) |
-| Resolve conflicting policy guidance | [Case Research](skills/cs-research/SKILL.md) |
-| Give another team enough evidence to act | [Escalation Brief](skills/cs-escalation/SKILL.md) |
-| Compare volumes and rates across channels | [Support Dashboard](skills/cs-dashboard/SKILL.md) |
-| Check routing rules, retries and schedules | [Automation Review](skills/cs-automation-review/SKILL.md) |
-| Draft a response grounded in confirmed facts | [Customer Reply Writer](skills/cs-reply/SKILL.md) |
+| Separate urgent cases from recurring issues | [Ticket Triage](skills/cx-triage/SKILL.md) |
+| Explain a change in satisfaction or handoffs | [Support Analytics](skills/cx-analytics/SKILL.md) |
+| Find bot regressions and duplicate escalations | [Customer Journey QA](skills/cx-browser-qa/SKILL.md) |
+| Turn a verified fix into self-service guidance | [Help Article Writer](skills/cx-kb-article/SKILL.md) |
+| Design a read-only help desk integration | [Support Integration Design](skills/cx-mcp-builder/SKILL.md) |
+| Resolve conflicting policy guidance | [Case Research](skills/cx-research/SKILL.md) |
+| Give another team enough evidence to act | [Escalation Brief](skills/cx-escalation/SKILL.md) |
+| Compare volumes and rates across channels | [Support Dashboard](skills/cx-dashboard/SKILL.md) |
+| Check routing rules, retries and schedules | [Automation Review](skills/cx-automation-review/SKILL.md) |
+| Draft a response grounded in confirmed facts | [Customer Reply Writer](skills/cx-reply/SKILL.md) |
 
 ## Use customer data carefully
 
